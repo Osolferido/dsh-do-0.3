@@ -1,0 +1,7 @@
+- insert:
+    - id: do
+      name: dsh-do
+      config:
+        defaultMaxRounds: 20
+        checkpointDir: ""
+        persist: true
